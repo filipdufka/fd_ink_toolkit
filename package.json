@@ -1,0 +1,12 @@
+{
+    "version":  "0.0.1",
+    "name":  "com.fd.ink_toolkit",
+    "description":  "fd_ink_toolkit",
+    "unity":  "2022.3",
+    "author":  {
+                   "email":  "filipdufka@gmail.com",
+                   "url":  "https://github.com/filipdufka/fd_ink_toolkit.git",
+                   "name":  "Filip Dufka"
+               },
+    "displayName":  "FD Ink Toolkit"
+}
